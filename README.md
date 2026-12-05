@@ -104,9 +104,7 @@ Runs in three flavours sharing one API: a **web app** (admin console, plant TV d
 > 🏆 **Award-winning project:** PROMALOG won the **2026 Regional Kaizen Award by Stellantis**, recognising the improvement it brought to the material request flow on the shop floor.
 
 <p align="center">
-  <a href="https://imgur.com/a/eRxNYRt">
-    <img src="assets/kaizen-2026-promalog.jpg" alt="The PROMALOG team with the Stellantis Regional Kaizen Award 2026" width="100%"/>
-  </a>
+  <img src="assets/kaizen-2026-promalog.jpg" alt="The PROMALOG team with the Stellantis Regional Kaizen Award 2026" width="100%"/>
   <br/>
   <sub>The team receiving the Stellantis Regional Kaizen Award 2026 for PROMALOG</sub>
 </p>
