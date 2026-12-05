@@ -20,6 +20,7 @@ I’m a **Full-Stack Developer** specialized in creating **enterprise-grade syst
 Over the years, I’ve built end-to-end applications connecting logistics, production, quality assurance, and administrative sectors —  
 delivering secure, efficient, and data-driven solutions for PROMA Group LATAM.
 
+- 🏆 **Stellantis Regional Kaizen Award 2026** winner with **PROMALOG**.  
 - 💼 Experience with **industrial digital transformation** and automation.  
 - 🔐 Focused on **security, scalability, and user experience**.  
 - 🧩 Strong background in **backend APIs, database architecture**, and **process mapping**.  
@@ -94,7 +95,22 @@ Runs in three flavours sharing one API: a **web app** (admin console, plant TV d
 
 ---
 
-### <img src="https://i.imgur.com/czyuMoa.png" alt="PROMA Logo" width="20" height="20" /> **PROMALOG**
+### <img src="https://i.imgur.com/czyuMoa.png" alt="PROMA Logo" width="20" height="20" /> **PROMALOG** <sub>🏆 Stellantis Regional Kaizen Award 2026</sub>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/🏆_Winner-Stellantis_Regional_Kaizen_Award_2026-FFB000?style=for-the-badge" alt="Winner — Stellantis Regional Kaizen Award 2026"/>
+</p>
+
+> 🏆 **Award-winning project:** PROMALOG won the **2026 Regional Kaizen Award by Stellantis**, recognising the improvement it brought to the material request flow on the shop floor.
+
+<p align="center">
+  <a href="https://imgur.com/a/eRxNYRt">
+    <img src="assets/kaizen-2026-promalog.jpg" alt="Holding the Stellantis Regional Kaizen Award 2026 at the PROMA showroom" width="100%"/>
+  </a>
+  <br/>
+  <sub>Receiving the Stellantis Regional Kaizen Award 2026 for PROMALOG</sub>
+</p>
+
 **Sector:** Logistics  
 **Description:**  
 Application designed to streamline the request process for components and materials.  
