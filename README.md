@@ -105,10 +105,10 @@ Runs in three flavours sharing one API: a **web app** (admin console, plant TV d
 
 <p align="center">
   <a href="https://imgur.com/a/eRxNYRt">
-    <img src="assets/kaizen-2026-promalog.jpg" alt="Holding the Stellantis Regional Kaizen Award 2026 at the PROMA showroom" width="100%"/>
+    <img src="assets/kaizen-2026-promalog.jpg" alt="The PROMALOG team with the Stellantis Regional Kaizen Award 2026" width="100%"/>
   </a>
   <br/>
-  <sub>Receiving the Stellantis Regional Kaizen Award 2026 for PROMALOG</sub>
+  <sub>The team receiving the Stellantis Regional Kaizen Award 2026 for PROMALOG</sub>
 </p>
 
 **Sector:** Logistics  
