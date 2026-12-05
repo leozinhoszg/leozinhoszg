@@ -43,6 +43,7 @@ delivering secure, efficient, and data-driven solutions for PROMA Group LATAM.
   <img src="https://i.imgur.com/gftvko0.png" alt="Vue" width="55" style="margin: 35px;"/>
   <img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" width="55" style="margin: 35px;"/>
   <img src="https://skillicons.dev/icons?i=dart" alt="Dart" width="55" style="margin: 35px;"/>
+  <img src="https://skillicons.dev/icons?i=java" alt="Java" width="55" style="margin: 35px;"/>
   <img src="https://i.imgur.com/JxQOEDB.png" alt="HTML5" width="55" style="margin: 35px;"/>
   <img src="https://i.imgur.com/f9QYcQ9.png" alt="CSS3" width="55" style="margin: 35px;"/>
   <img src="https://i.imgur.com/OST2Urm.png" alt="Tailwind" width="55" style="margin: 35px;"/>
@@ -65,11 +66,33 @@ delivering secure, efficient, and data-driven solutions for PROMA Group LATAM.
   <img src="https://i.imgur.com/xki9hrE.png" alt="Git" width="60" style="margin: 35px;"/>
   <img src="https://i.imgur.com/kApnlnN.png" alt="Vercel" width="60" style="margin: 35px;"/>
   <img src="https://skillicons.dev/icons?i=prisma" alt="Prisma" width="60" style="margin: 35px;"/>
+  <img src="https://skillicons.dev/icons?i=raspberrypi" alt="Raspberry Pi" width="60" style="margin: 35px;"/>
 </p>
 
 ---
 
 ## 🏭 PROMA Group Projects
+
+### <img src="https://i.imgur.com/czyuMoa.png" alt="PROMA Logo" width="20" height="20" /> **PPMSX — PROMA MES** <sub>🌍 current project · global scope</sub>
+**Sectors:** Production, Quality, Maintenance, Safety, Logistics and People — PROMA plants worldwide  
+**Description:**  
+PROMA's own Manufacturing Execution System, written from scratch to replace the legacy shop-floor MES across the group's plants.  
+Reads the real machines through **Modbus TCP and OPC UA**, showing machine status in real time with downtime, production orders synced with the Datasul ERP, finite-capacity scheduling on an interactive Gantt chart, lot traceability, label printing and **OEE**.  
+Also covers control plans and checklists, corrective and preventive maintenance, safety reports and continuous improvement.  
+Runs in three flavours sharing one API: a **web app** (admin console, plant TV dashboard, operator kiosk), a **Java desktop client** for the shop-floor stations and a **Raspberry Pi image** for the touch terminals at each machine. Available in **9 languages**, including Arabic with right-to-left layout, and built on its own design system.  
+
+**Technologies:** 
+<img src="https://i.imgur.com/NsTeJZp.png" alt="NodeJS" width="25" style="vertical-align: middle; margin-left: 10px;"/>
+<img src="https://i.imgur.com/jCADgyl.png" alt="TypeScript" width="25" style="vertical-align: middle; margin-left: 10px;"/>
+<img src="https://i.imgur.com/uZz6SFm.png" alt="JavaScript" width="25" style="vertical-align: middle; margin-left: 10px;"/>
+<img src="https://skillicons.dev/icons?i=java" alt="Java" width="25" style="vertical-align: middle; margin-left: 10px;"/>
+<img src="https://i.imgur.com/JxQOEDB.png" alt="HTML5" width="25" style="vertical-align: middle; margin-left: 10px;"/>
+<img src="https://i.imgur.com/f9QYcQ9.png" alt="CSS3" width="25" style="vertical-align: middle; margin-left: 10px;"/>
+<img src="https://i.imgur.com/elxJr4z.png" alt="PostgreSQL" width="25" style="vertical-align: middle; margin-left: 10px;"/>
+<img src="https://skillicons.dev/icons?i=raspberrypi" alt="Raspberry Pi" width="25" style="vertical-align: middle; margin-left: 10px;"/>
+<img src="https://i.imgur.com/zOEniyh.png" alt="Docker" width="25" style="vertical-align: middle; margin-left: 10px;"/>
+
+---
 
 ### <img src="https://i.imgur.com/czyuMoa.png" alt="PROMA Logo" width="20" height="20" /> **PROMALOG**
 **Sector:** Logistics  
